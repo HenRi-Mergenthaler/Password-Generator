@@ -1,0 +1,149 @@
+body{
+    background-color: #1C1C1C;
+    color: white;
+    font-family: sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+.container{
+    background-color: #1F2937;
+    padding: 50px;
+
+    margin: 80px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: ce;
+}
+
+h1{
+    margin: 0px;
+    font-size: 55px;
+    font-weight: bold;
+}
+
+.green-txt{
+    color: #10B981;
+}
+
+h2{
+    margin: 5px 0px;
+}
+
+h2{
+    font-size: 19px;
+    color: rgb(172, 172, 172);
+}
+
+.form{
+    margin: 30px 0 20px 0;
+    color: rgb(172, 172, 172);
+}
+
+.checkbox{
+    height: 15px;
+    width: 15px;
+    margin: 5px 0;
+    background-color: #273549;
+    color: red;
+    border: none;
+    accent-color: #273549;
+}
+
+.form p{
+    margin: 10px 0 0 0px;
+}
+
+.form input{
+    font-size: 17px;
+    padding: 9px 15px;
+    width: 50px;
+    margin-top: 3px;
+    color: white;
+    accent-color: white;
+    background-color: #273549;
+    border: none;
+    border-radius: 3px;
+
+    &::placeholder{
+        color: rgb(181, 181, 181);
+    }
+}
+
+button{
+    width: fit-content;
+    padding: 9px 15px;
+    margin-top: 20px;
+    font-size: 17px;
+    border: none;
+    border-radius: 3px;
+    background-color: #10B981;
+    color: white;
+    cursor: pointer;
+
+    &:hover{
+        background-color: #00754e;
+    }
+}
+
+hr{
+    width: 100%;
+    height: 2px;
+    border: none;
+    background-color:  #273549;
+}
+
+.passwords-container{
+    display: flex;
+}
+
+.password-output{
+    width: 200px;
+    height: 40px;
+    margin: 20px;
+    background-color: #273549;
+    border-radius: 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.password-output .password-p{
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.password-cointainer-inner{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.passwords-container .copy-icon{
+    opacity: 0;
+    padding: 10px;
+    position: absolute;
+    top: 140%;
+    background-color: #273549;
+    border-radius: 6px;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    font-weight: bold;
+
+    &::after{
+        content: "";
+        border-left: solid transparent 10px ;
+        border-right: solid transparent 10px ;
+        border-bottom: solid 10px #273549;
+        position: absolute;
+        bottom: 100%;
+    }
+}
+
+.password-output:hover .copy-icon{
+    opacity: 1;
+}

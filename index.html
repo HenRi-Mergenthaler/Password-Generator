@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--https://www.figma.com/design/NEj9JDycMjF3XKXq7swoc9/Random-Password-Generator--New-version-?node-id=0-1&p=f-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gere uma</h1>
+        <h1 class="green-txt">senha aleatoria</h1>
+        <h2>Nunca use uma senha não segura novamente.</h2>
+
+        <div class="form">
+            <input class="checkbox" type="checkbox" checked name="nieeee"  id="hasNumbers">
+            <label for="hasLetters">Números</label><br>
+            <input class="checkbox" type="checkbox" checked name="nieeee"  id="hasSimbols">
+            <label for="hasLetters">Simbolos</label><br>
+            <p>Tamanho da senha:</p>
+            <input type="text" placeholder="Ex:20" id="passwordLen-inpt"><br>
+            <button id="generate-btn" onclick="generatePasswordButton()">Gerar Senhas</button>
+        </div>
+        
+
+        <hr>
+        <div class="passwords-container">
+            <div class="password-cointainer-inner">
+                <div class="password-output">
+                    <p onclick="copyPasswordOne()" class="password-p" id="password-output-one-p"></p>
+                    <span class="copy-icon" id="copy-icon-one">Copiar Texto</span>
+                </div>
+            </div>
+            <div class="password-cointainer-inner">
+                <div class="password-output">
+                    <p onclick="copyPasswordTwo()" class="password-p" id="password-output-two-p"></p>
+                    <span class="copy-icon"  id="copy-icon-two">Copiar Texto</span>
+                </div>
+            </div>
+
+            
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
